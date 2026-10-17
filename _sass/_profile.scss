@@ -8,6 +8,53 @@
     p { margin-left: 20px; }
 }
 
+.profile-card {
+    display: grid;
+    grid-template-columns: 193px minmax(0, 1fr);
+    column-gap: 56px;
+
+    &__portrait {
+        display: block;
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 16px;
+        min-width: 0;
+
+        p {
+            margin: 0;
+        }
+    }
+
+    a:focus-visible {
+        outline: 2px solid $theme-color;
+        outline-offset: 3px;
+    }
+
+    @include media-query(760px) {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 24px;
+
+        &__portrait {
+            width: 193px;
+            max-width: 100%;
+        }
+
+        &__info {
+            overflow-wrap: anywhere;
+        }
+    }
+}
+
 .news {
     border-top: 1px solid $grey-color-light;
     margin-top: 30px;

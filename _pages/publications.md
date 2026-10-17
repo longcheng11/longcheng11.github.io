@@ -28,6 +28,7 @@ description: Long Cheng, publications
 12. Yu Jin, Qingle Wang, Xinhao Li, Yue Li, Yuancheng Li, Kejia Zhang, Hao Liu, Long Cheng. [Quantum support vector machine for power quality analysis](https://doi.org/10.1016/B978-0-44-330259-6.00019-0), *Quantum Computational AI*, 2026 (Book Chapter)
 13. Yan Gu, Shuhong Dai, Cong Liu, Qingle Wang, Long Cheng. [Hybrid quantum-classical reinforcement learning for scheduling systems](https://doi.org/10.1016/B978-0-44-330259-6.00015-3), *Quantum Computational AI*, 2026 (Book Chapter)
 14. 房方, 吴兴堂, 程龙, 胡阳, 孙笠, 许昱涵, 张怡. [电力智算系统构建理论与关键技术](https://doi.org/10.1360/SST-2025-0152), *中国科学: 技术科学*, 2026.
+15. Jiazheng Zhang, Cheng Liu, Long Cheng, Xiaowei Li, Huawei Li. [Syntax-Aware Detection of Training Data Contamination in Code LLMs](https://doi.org), *Proc. Conference on Empirical Methods in Natural Language Processing (EMNLP)*, 2026
 
 #### **2025**
 1. Long Cheng, Nishant Saurabh, Ying Mao. [Quantum Computational AI](https://doi.org/10.1016/C2024-0-00074-4), Morgan Kaufmann, 2025 (**Edited Book**)

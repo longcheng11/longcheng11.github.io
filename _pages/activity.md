@@ -56,6 +56,8 @@ description: Long Cheng, activities
 - The 6th Int. Conference on Knowledge Engineering and Semantic Web (KESW), 2015.
 
 #### **Reviewer for Journals and Conferences**
+- AAAI Conference on Artificial Intelligence (AAAI), 2027.<br>
+- IEEE Transactions on Services Computing, 2026.<br>
 - IEEE Transactions on Smart Grid, 2024.<br>
 - IEEE Transactions on Automation Science and Engineering, 2024.<br>
 - Information Sciences, 2024.<br>
